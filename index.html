@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="sr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Fero Floor | Industrijski podovi</title>
+    <meta
+      name="description"
+      content="Izrada industrijskih betonskih podova za hale, garaže, radionice i poslovne prostore"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@300;400;500;600;700;800;900&display=swap&subset=latin-ext"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ["Noto Sans", "ui-sans-serif", "system-ui"],
+            },
+            colors: {
+              ink: "#111210",
+              smoke: "#e4e2dc",
+              concrete: "#b9b8b1",
+              graphite: "#262725",
+              acid: "#8f9b63",
+              rust: "#7f341f",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+
+      .concrete-bg {
+        background:
+          linear-gradient(rgba(228, 226, 220, 0.84), rgba(228, 226, 220, 0.9)),
+          url("concrete.webp") center / cover;
+      }
+
+      .dark-concrete {
+        background:
+          linear-gradient(rgba(17, 18, 16, 0.9), rgba(17, 18, 16, 0.92)),
+          url("concrete.webp") center / cover;
+      }
+
+      .photo {
+        filter: grayscale(0.68) contrast(1.08) brightness(0.86);
+      }
+
+      .photo:hover {
+        filter: grayscale(0.2) contrast(1.04) brightness(0.94);
+      }
+
+      .cut-title {
+        text-wrap: balance;
+      }
+    </style>
+  </head>
+  <body class="bg-ink font-sans text-ink antialiased">
+    <main class="overflow-hidden">
+      <section id="top" class="concrete-bg relative min-h-screen p-4 sm:p-6 lg:p-8">
+        <header class="relative z-20 grid grid-cols-3 items-center text-sm font-semibold">
+          <a href="#top">Fero Floor</a>
+          <a href="#radovi" class="justify-self-center">Radovi</a>
+          <a href="#kontakt" class="justify-self-end">Kontakt</a>
+        </header>
+
+        <div class="relative z-10 grid min-h-[calc(100vh-64px)] grid-cols-12 grid-rows-[auto_auto_1fr] gap-7 pt-12 lg:gap-8">
+          <div class="col-span-12 lg:col-span-7">
+            <p class="mb-4 max-w-md text-sm font-bold uppercase tracking-[0.28em] text-rust">
+              Industrijski betonski podovi
+            </p>
+            <h1
+              class="cut-title max-w-[900px] text-[clamp(3.8rem,10.5vw,9.4rem)] font-black uppercase leading-[1.02] tracking-[-0.025em]"
+            >
+              Fero Floor
+            </h1>
+          </div>
+
+          <figure
+            class="relative col-span-9 col-start-4 row-start-2 mt-8 overflow-hidden border-[10px] border-ink bg-ink shadow-[18px_18px_0_#8f9b63] sm:col-span-6 sm:col-start-7 lg:col-span-4 lg:col-start-9 lg:row-start-1 lg:mt-28"
+          >
+            <img
+              src="35069a46-e36d-498e-88ea-a9a9cee1908c.webp"
+              alt="Mašinska obrada industrijskog poda"
+              class="photo aspect-[0.8] h-full w-full object-cover transition duration-500"
+            />
+            <figcaption class="absolute right-3 top-3 bg-acid px-2 py-1 text-xs font-black">
+              01
+            </figcaption>
+          </figure>
+
+          <div
+            class="col-span-12 row-start-3 grid items-end gap-5 self-end lg:grid-cols-[0.6fr_0.4fr]"
+          >
+            <figure
+              class="relative w-full max-w-3xl -rotate-1 overflow-hidden border-[10px] border-ink bg-ink shadow-[-18px_18px_0_#7f341f]"
+            >
+              <img
+                src="026bc392-e166-466d-905b-792ee7403161.webp"
+                alt="Završna obrada betonskog poda"
+                class="photo aspect-[1.6] w-full object-cover transition duration-500"
+              />
+              <figcaption class="absolute right-3 top-3 bg-smoke px-2 py-1 text-xs font-black">
+                02
+              </figcaption>
+            </figure>
+
+            <div class="relative z-10 max-w-xl justify-self-end border-l-4 border-ink pl-5">
+              <p class="text-[clamp(1.12rem,2.15vw,2.2rem)] font-black leading-[1.18] tracking-normal">
+                Izrada ravnih čvrstih i brutalno čistih podova za hale garaže
+                radionice i poslovne prostore
+              </p>
+              <div class="mt-6 flex flex-wrap gap-3">
+                <a href="#kontakt" class="bg-ink px-5 py-3 text-sm font-black uppercase text-smoke">
+                  Zatraži ponudu
+                </a>
+                <a
+                  href="https://www.instagram.com/fero.floor/"
+                  target="_blank"
+                  rel="noreferrer"
+                  class="border-2 border-ink px-5 py-3 text-sm font-black uppercase"
+                >
+                  Instagram
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="absolute left-4 top-1/2 hidden -translate-y-1/2 -rotate-90 text-xs font-black uppercase tracking-[0.4em] lg:block">
+          Beton / Ravno / Čvrsto
+        </div>
+        <div class="absolute bottom-6 right-6 hidden text-right text-xs font-black uppercase tracking-[0.24em] lg:block">
+          Fero Floor<br />Kvalitet Pod Nogama
+        </div>
+      </section>
+
+      <section class="dark-concrete relative px-5 py-20 text-smoke sm:px-8 lg:px-12 lg:py-28">
+        <div class="grid gap-6 lg:grid-cols-12">
+          <p class="col-span-12 text-sm font-bold uppercase tracking-[0.3em] text-acid lg:col-span-3">
+            Šta je važno
+          </p>
+          <h2
+            class="col-span-12 text-[clamp(2.45rem,5.8vw,5.8rem)] font-black uppercase leading-[1.02] tracking-[-0.025em] lg:col-span-9"
+          >
+            Pod Mora Da Radi Pre Nego Što Izgleda Dobro
+          </h2>
+        </div>
+        <div class="mt-16 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <div class="border border-smoke/20 bg-ink/25 p-5">
+            <span class="text-5xl font-black text-acid">01</span>
+            <h3 class="mt-10 text-2xl font-black">Priprema</h3>
+            <p class="mt-3 text-sm leading-relaxed text-smoke/65">
+              Pregled podloge namene prostora opterećenja i potrebnih padova
+            </p>
+          </div>
+          <div class="border border-smoke/20 bg-ink/25 p-5 sm:translate-y-8">
+            <span class="text-5xl font-black text-acid">02</span>
+            <h3 class="mt-10 text-2xl font-black">Betoniranje</h3>
+            <p class="mt-3 text-sm leading-relaxed text-smoke/65">
+              Ravnanje sloja kontrola površine i rad u ritmu gradilišta
+            </p>
+          </div>
+          <div class="border border-smoke/20 bg-ink/25 p-5 lg:-translate-y-6">
+            <span class="text-5xl font-black text-acid">03</span>
+            <h3 class="mt-10 text-2xl font-black">Obrada</h3>
+            <p class="mt-3 text-sm leading-relaxed text-smoke/65">
+              Mašinsko zaglađivanje za čvrstu i mirnu završnu površinu
+            </p>
+          </div>
+          <div class="border border-smoke/20 bg-ink/25 p-5 sm:translate-y-12">
+            <span class="text-5xl font-black text-acid">04</span>
+            <h3 class="mt-10 text-2xl font-black">Završnica</h3>
+            <p class="mt-3 text-sm leading-relaxed text-smoke/65">
+              Pod koji ostaje funkcionalan čist i spreman za ozbiljan rad
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="radovi" class="concrete-bg px-4 py-20 sm:px-6 lg:px-8 lg:py-28">
+        <div class="mb-14 flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+          <div>
+            <p class="mb-4 text-sm font-black uppercase tracking-[0.3em] text-rust">Radovi</p>
+            <h2 class="text-[clamp(2.65rem,6.7vw,6.5rem)] font-black uppercase leading-[1.02] tracking-[-0.025em]">
+              Galerija Sa Terena
+            </h2>
+          </div>
+          <p class="max-w-md border-l-4 border-ink pl-5 text-xl font-black leading-tight">
+            Fotografije radova ne moraju da stoje u pravilnoj mreži jer ni
+            gradilište nikad nije pravilno
+          </p>
+        </div>
+
+        <div class="relative grid auto-rows-[120px] grid-cols-6 gap-4 lg:auto-rows-[105px] lg:grid-cols-12">
+          <article class="relative col-span-6 row-span-4 overflow-hidden border-[8px] border-ink bg-ink lg:col-span-5 lg:row-span-5">
+            <img src="92d337b8-9475-4bb6-a929-8f40c018f3ac.webp" alt="Industrijski prostor" class="photo h-full w-full object-cover transition duration-500" />
+            <span class="absolute right-3 top-3 bg-acid px-2 py-1 text-xs font-black">01</span>
+            <h3 class="absolute bottom-5 left-4 max-w-[76%] text-xl font-black uppercase leading-[1.12] tracking-normal text-smoke sm:text-2xl">Industrijski prostor</h3>
+          </article>
+
+          <article class="relative col-span-6 row-span-3 overflow-hidden border-[8px] border-ink bg-ink lg:col-span-4 lg:col-start-6">
+            <img src="e483c230-84b4-4b16-bdac-c902aea63d31.webp" alt="Sveža podloga" class="photo h-full w-full object-cover transition duration-500" />
+            <span class="absolute right-3 top-3 bg-smoke px-2 py-1 text-xs font-black">02</span>
+            <h3 class="absolute bottom-5 left-4 max-w-[76%] text-lg font-black uppercase leading-[1.12] tracking-normal text-smoke sm:text-xl">Sveža podloga</h3>
+          </article>
+
+          <article class="relative col-span-6 row-span-4 overflow-hidden border-[8px] border-ink bg-ink lg:col-span-3 lg:col-start-10 lg:row-span-6">
+            <img src="35069a46-e36d-498e-88ea-a9a9cee1908c.webp" alt="Mašinska obrada" class="photo h-full w-full object-cover transition duration-500" />
+            <span class="absolute right-3 top-3 bg-rust px-2 py-1 text-xs font-black text-smoke">03</span>
+            <h3 class="absolute bottom-5 left-4 max-w-[76%] text-lg font-black uppercase leading-[1.12] tracking-normal text-smoke sm:text-xl">Mašinska obrada</h3>
+          </article>
+
+          <article class="relative col-span-6 row-span-3 overflow-hidden border-[8px] border-ink bg-ink lg:col-span-4 lg:col-start-2">
+            <img src="b8be7926-32e4-4ca0-a983-106f1840a5e0.webp" alt="Radovi na objektu" class="photo h-full w-full object-cover transition duration-500" />
+            <span class="absolute right-3 top-3 bg-smoke px-2 py-1 text-xs font-black">04</span>
+            <h3 class="absolute bottom-5 left-4 max-w-[76%] text-lg font-black uppercase leading-[1.12] tracking-normal text-smoke sm:text-xl">Radovi na objektu</h3>
+          </article>
+
+          <article class="relative col-span-6 row-span-3 overflow-hidden border-[8px] border-ink bg-ink lg:col-span-4 lg:col-start-6">
+            <img src="fa7b90ee-8522-415f-ab64-a38b1cb7cbbb.webp" alt="Detalj izvedbe" class="photo h-full w-full object-cover transition duration-500" />
+            <span class="absolute right-3 top-3 bg-acid px-2 py-1 text-xs font-black">05</span>
+            <h3 class="absolute bottom-5 left-4 max-w-[76%] text-lg font-black uppercase leading-[1.12] tracking-normal text-smoke sm:text-xl">Detalj izvedbe</h3>
+          </article>
+        </div>
+      </section>
+
+      <section id="kontakt" class="dark-concrete px-5 py-20 text-smoke sm:px-8 lg:px-12 lg:py-28">
+        <div class="grid gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:items-end">
+          <div>
+            <p class="mb-5 text-sm font-black uppercase tracking-[0.3em] text-acid">Kontakt</p>
+            <h2 class="max-w-5xl text-[clamp(2.65rem,6.5vw,6.4rem)] font-black uppercase leading-[1.02] tracking-[-0.025em]">
+              Treba Ti Pod Koji Može Da Izdrži
+            </h2>
+            <a
+              href="https://www.instagram.com/fero.floor/"
+              target="_blank"
+              rel="noreferrer"
+              class="mt-10 inline-flex items-center gap-4 bg-acid px-6 py-4 text-2xl font-black uppercase text-ink"
+            >
+              @fero.floor <span>↗</span>
+            </a>
+          </div>
+
+          <form
+            action="https://api.web3forms.com/submit"
+            method="POST"
+            class="border border-smoke/20 bg-smoke p-4 text-ink shadow-[16px_16px_0_#8f9b63] sm:p-6"
+          >
+            <input type="hidden" name="access_key" value="15610fe3-589c-423d-8c10-8c86ab966a60" />
+            <input type="hidden" name="subject" value="Nova poruka sa Fero Floor sajta" />
+            <input type="hidden" name="from_name" value="Fero Floor sajt" />
+            <input type="checkbox" name="botcheck" class="hidden" tabindex="-1" autocomplete="off" />
+
+            <div class="grid gap-4">
+              <label class="grid gap-2">
+                <span class="text-xs font-black uppercase tracking-[0.22em] text-ink/55">Ime</span>
+                <input
+                  name="name"
+                  type="text"
+                  required
+                  class="border-2 border-ink bg-transparent px-4 py-3 text-base font-semibold outline-none placeholder:text-ink/35 focus:bg-white"
+                  placeholder="Ime i prezime"
+                />
+              </label>
+
+              <label class="grid gap-2">
+                <span class="text-xs font-black uppercase tracking-[0.22em] text-ink/55">Telefon ili email</span>
+                <input
+                  name="contact"
+                  type="text"
+                  required
+                  class="border-2 border-ink bg-transparent px-4 py-3 text-base font-semibold outline-none placeholder:text-ink/35 focus:bg-white"
+                  placeholder="Broj telefona ili email"
+                />
+              </label>
+
+              <label class="grid gap-2">
+                <span class="text-xs font-black uppercase tracking-[0.22em] text-ink/55">Lokacija</span>
+                <input
+                  name="location"
+                  type="text"
+                  class="border-2 border-ink bg-transparent px-4 py-3 text-base font-semibold outline-none placeholder:text-ink/35 focus:bg-white"
+                  placeholder="Grad ili mesto"
+                />
+              </label>
+
+              <label class="grid gap-2">
+                <span class="text-xs font-black uppercase tracking-[0.22em] text-ink/55">Poruka</span>
+                <textarea
+                  name="message"
+                  required
+                  rows="5"
+                  class="resize-none border-2 border-ink bg-transparent px-4 py-3 text-base font-semibold outline-none placeholder:text-ink/35 focus:bg-white"
+                  placeholder="Kvadratura prostora namena objekta trenutno stanje poda"
+                ></textarea>
+              </label>
+
+              <button
+                type="submit"
+                class="mt-2 bg-ink px-6 py-4 text-left text-lg font-black uppercase text-smoke transition hover:bg-rust"
+              >
+                Pošalji upit →
+              </button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <footer class="bg-ink px-5 py-6 text-sm font-semibold text-smoke/55 sm:px-8 lg:px-12">
+        <p><center>Website powered by &copy; Računarolog</center></p>
+      </footer>
+    </main>
+  </body>
+</html>
